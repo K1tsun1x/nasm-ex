@@ -1,0 +1,9 @@
+node_modules
+src
+.vscode
+.git
+*.ts
+*.log
+*.map
+*.vsix
+*.asm

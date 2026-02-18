@@ -1,0 +1,74 @@
+{
+  "name": "nasm-ex",
+  "displayName": "NASM?EX",
+  "description": "Extension for NASM (Netwide Assembler) assembly language (.asm)",
+  "publisher": "K1tsun1x",
+  "version": "1.0.0",
+  "icon": "images/icon512x512.png",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Other", "Programming Languages"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "keywords": [
+    "assembler",
+    "assembly",
+    "assembly language",
+    "assemblylanguage",
+    "asm",
+    "nasm",
+    "netwide asm",
+    "netwideasm",
+    "netwideassembler",
+    "netwide assembler"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/K1tsun1x/nasm-ex.git"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "nasm",
+        "aliases": ["Netwide Assembler", "NASM", "Netwide ASM", "nasm", "ASM", "assembly", "asm"],
+        "extensions": [".asm"],
+        "icon": {
+          "light": "images/icon512x512.png",
+          "dark": "images/icon512x512.png"
+        },
+        "configuration": "language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "nasm",
+        "scopeName": "source.nasm",
+        "path": "syntaxes/nasm.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "nasm",
+        "path": "snippets/nasm.json"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.109.0",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.54.0",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3"
+  }
+}

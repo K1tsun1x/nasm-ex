@@ -1,0 +1,34 @@
+{
+  "scopeName": "source.nasm",
+  "name": "nasm",
+  "patterns": [
+    {
+        "name": "keyword.control.nasm",
+        "match": "(?i)\\b(aaa|aad|aam|aas|adc|add|and|call|cbw|clc|cld|cli|cmc|cmp|cmpsb|cmpsw|cwd|daa|das|dec|div|esc|hlt|idiv|imul|in|inc|int|into|iret|ja|jae|jb|jbe|jc|je|jg|jge|jl|jle|jna|jnae|jnb|jnbe|jnc|jne|jng|jnge|jnl|jnle|jno|jnp|jns|jnz|jo|jp|jpe|jpo|js|jz|jcxz|jmp|lahf|lds|lea|les|lock|lodsb|lodsw|loop|loope|loopne|loopnz|loopz|mov|movsb|movsw|mul|neg|nop|not|or|out|pop|popf|push|pushf|rcl|rcr|rep|repe|repne|repnz|repz|ret|retn|retf|rol|ror|sahf|sal|sar|sbb|scasb|scasw|shl|shr|stc|std|sti|stosb|stosw|sub|test|wait|xchg|xlat|xor|pusha|popa|bound|push|iimul|insb|insw|outsb|outsw|enter|leave|lgdt|lidt|lmsw|clts|lldt|ltr|sgdt|sidt|smsw|sldt|str|arpl|lar|lsl|verr|verw|loadall|storeall|lodsd|stosd|movsd|cmpsd|scasd|insd|outsd|cwde|cdq|jecxz|pushad|popad|pushfd|popfd|iretd|bt|bts|btr|btc|bsf|shld|shrd|movzx|movsx|seta|setae|setb|setbe|setc|sete|setg|setge|setl|setle|setna|setnae|setnb|setnbe|setnc|setne|setng|setnge|setnl|setnle|setno|setnp|setns|setnz|seto|setp|setpe|setpo|sets|setz|setcxz|lfs|lgs|lss|icebp|int01|int1|umov|xbts|ibts|loadalld|loadall386|bswap|cmpxchg|xadd|invlpg|wbinvd|invd|rdmsr|wrmsr|rsm|cpuid|cmpxchg8b|rdtsc|rdpmc|cmova|cmovae|cmovb|cmovbe|cmovc|cmove|cmovg|cmovge|cmovl|cmovle|cmovna|cmovnae|cmovnb|cmovnbe|cmovnc|cmovne|cmovng|cmovnge|cmovnl|cmovnle|cmovno|cmovnp|cmovns|cmovnz|cmovo|cmovp|cmovpe|cmovpo|cmovs|cmovz|cmovcxz|nopl|ud2|ud2a|ud1|ud2b|oio|ud0|syscall|sysret|sysenter|sysexit|cdqe|cqo|cmpsq|cmpxchg16b|iretq|jrcxz|lodsq|movsxd|movsq|popfq|pushfq|scasq|stosq|swapgs|udb|popcnt|lzcnt|tzcnt|andn|bextr|blsi|blsmsk|blsr|bzhi|mulx|pdep|pext|rorx|sarx|shrx|shlx|xbegin|xabort|xend|xtest|xacquire|xrelease|xsusldtrk|xresldtrk|incsspd|incsspq|rdsspd|rdsspq|saveprevssp|rstorssp|wrssd|wrssq|wrussd|wrussq|setssbsy|clrssbsy|endbr32|endbr64|notrack|xsave|xsave64|xrstor|xrstor64|xgetbv|xsetbv|xsaveopt|xsaveopt64|xsavec|xsavec64|xsaves|xsaves64|xrstors|xrstors64|sfence|lfence|mfence|pause|monitor|mwait|rdtscp|crc32|movbe|invpcid|adcx|adox|clac|stac|rdpid|finit|fninit|fldcw|fstcw|fnstcw|fstsw|fnstsw|fclex|fnclex|fldenv|fstenv|fnstenv|fsave|fnsave|frstor|feni|fneni|fdisi|fndisi|fld|fst|fstp|fldz|fld1|fldpi|fldl2t|fldl2e|fldlg2|fldln2|fxch|fild|fist|fistp|fbld|fbstp|fadd|fmul|fsub|fsubr|fdiv|fdivr|fcom|faddp|fmulp|fsubp|fsubrp|fdivp|fdivrp|fcomp|fcompp|fiadd|fimul|fisub|fisubr|fidiv|fidivr|ficom|ficomp|fchs|fabs|ftst|fxam|fxtract|fprem|fsqrt|frndint|fscale|f2xm1|fyl2x|fptan|fpatan|fyl2xp1|fnop|fdecstp|fincstp|ffree|wait|fwait|fstpnce|ffreep|fnsetpm|fnstsw|fucom|fucomp|fucompp|fprem1|fsincos|fsin|fcos|fcmovb|fcmove|fcmovbe|fcmovu|fcmovnb|fcmovne|fcmovnbe|fcmovnu|fcomi|fcomip|fucomi|fucomip|fxsave|fxrstor|fisttp)\\b"
+    },
+    {
+        "name": "constant.language.nasm",
+        "match": "(?i)(\\b(section|segment|bits|org|global|extern|equ|istruc|struc|endstruc|proc|endproc|times|db|dw|dd|dq|dt|do|dy|dz|resb|resw|resd|resq|at)\\b|(%macro|%endmacro|%define|%assign|%if|%ifn|%ifdef|%ifndef|%else|%elif|%endif|%include|%is|%ifmacro|%ifdefalias|%ifctx|%ifid|%ifidni|%ifnum|%ifstr|%iftoken|%ifempty|%ifdirective|%ifusable|%ifusing|%iffile|%ifenv|%repl|%rep|%pathsearch|%depend|%use|%push|%pop|%arg|%stacksize|%local|%error|%warning|%fatal|%note|%pragma|%line|%clear)\\b)"
+    },
+    {
+        "name": "keyword.other.nasm",
+        "match": "(?i)\\b(al|cl|dl|bl|ah|ch|dh|bh|ax|cx|dx|bx|sp|bp|si|di|ip|eax|ecx|edx|ebx|esp|ebp|esi|edi|eip|rax|rcx|rdx|rbx|rsp|rbp|rsi|rdi|rip|cs|ds|es|fs|gs|ss|st0|st1|st2|st3|st4|st5|st6|st7|mm0|mm1|mm2|mm3|mm4|mm5|mm6|mm7|xmm0|xmm1|xmm2|xmm3|xmm4|xmm5|xmm6|xmm7|xmm8|xmm9|xmm10|xmm11|xmm12|xmm13|xmm14|xmm15|ymm0|ymm1|ymm2|ymm3|ymm4|ymm5|ymm6|ymm7|ymm8|ymm9|ymm10|ymm11|ymm12|ymm13|ymm14|ymm15|zmm0|zmm1|zmm2|zmm3|zmm4|zmm5|zmm6|zmm7|zmm8|zmm9|zmm10|zmm11|zmm12|zmm13|zmm14|zmm15|zmm16|zmm17|zmm18|zmm19|zmm20|zmm21|zmm22|zmm23|zmm24|zmm25|zmm26|zmm27|zmm28|zmm29|zmm30|zmm31)\\b"
+    },
+    {
+        "name": "constant.numeric.nasm",
+        "match": "\\b(0[xX][0-9A-Fa-f]+|0[oO]?[0-7]+|0[bB][01]+|\\d+|[0-9A-Fa-f]+[Hh]|[01]+[Bb])\\b"
+    },
+    {
+        "name": "variable.other.nasm",
+        "match": "(\\.)?\\b([a-zA-Z_$@][a-zA-Z0-9_@$]*)(\\.[a-zA-Z0-9_@$]+)*\\b:"
+    },
+    {
+        "name": "comment.line.semicolon.nasm",
+        "match": ";.*$"
+    },
+    {
+        "name": "string.quoted.nasm",
+        "match": "('([^']*)'|\"([^\"]*)\")"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+*.
+*.
+out/
+.vscode/
+.git/
+node_modules/
+*.vsix

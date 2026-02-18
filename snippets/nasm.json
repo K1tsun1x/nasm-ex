@@ -1,0 +1,32 @@
+{
+    "DEFINE block": {
+        "prefix": "def",
+        "body": [
+            "%define ${1:name}\t${2:value}"
+        ]
+    },
+    "MACRO block": {
+        "prefix": "macr",
+        "body": [
+            "%macro ${1:name}\t${2:num_args}",
+            "\t${3:}",
+            "%endmacro"
+        ]
+    },
+    "STRUCT block": {
+        "prefix": "st",
+        "body": [
+            "struc ${1:name}",
+            "\t${2:field_name} res${3:field_type} ${4:field_size}",
+            "endstruc"
+        ]
+    },
+    "PROC block": {
+        "prefix": "pr",
+        "body": [
+            "proc ${1:name}",
+            "\t${2:}",
+            "endproc"
+        ]
+    }
+}
